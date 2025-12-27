@@ -1,0 +1,5 @@
+.vscode/
+py_etl/
+.env
+__pycache__/
+.logs/

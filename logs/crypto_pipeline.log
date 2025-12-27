@@ -1,0 +1,34 @@
+2025-12-27 02:05:35,887 - INFO - Iniciando Pipeline Crypto-Analytics
+2025-12-27 02:05:35,887 - INFO - Consultando API: https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=10&page=1&sparkline=false
+2025-12-27 02:05:36,067 - INFO - Respuesta brindada con exito con status: 200
+2025-12-27 02:05:36,068 - INFO - --Iniciando Transformacion--
+2025-12-27 02:05:36,070 - INFO - DataFrame Maestro creado con 10 filas
+2025-12-27 02:05:36,074 - INFO - Transformacion lista. Dimension: 10 filas, Hechos: 10 filas
+2025-12-27 02:05:36,091 - ERROR - Fallo critico: No module named 'psycopg2'
+Traceback (most recent call last):
+  File "/home/donosty/Escritorio/ETL2/main.py", line 43, in run_pipeline
+    loader = DataLoader()
+             ^^^^^^^^^^^^
+  File "/home/donosty/Escritorio/ETL2/src/load.py", line 19, in __init__
+    self.engine = create_engine(self.db_url)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in create_engine
+  File "/home/donosty/Escritorio/ETL2/py_etl/lib/python3.12/site-packages/sqlalchemy/util/deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/donosty/Escritorio/ETL2/py_etl/lib/python3.12/site-packages/sqlalchemy/engine/create.py", line 617, in create_engine
+    dbapi = dbapi_meth(**dbapi_args)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/donosty/Escritorio/ETL2/py_etl/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/psycopg2.py", line 696, in import_dbapi
+    import psycopg2
+ModuleNotFoundError: No module named 'psycopg2'
+2025-12-27 02:07:33,494 - INFO - Iniciando Pipeline Crypto-Analytics
+2025-12-27 02:07:33,494 - INFO - Consultando API: https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=10&page=1&sparkline=false
+2025-12-27 02:07:33,674 - INFO - Respuesta brindada con exito con status: 200
+2025-12-27 02:07:33,675 - INFO - --Iniciando Transformacion--
+2025-12-27 02:07:33,677 - INFO - DataFrame Maestro creado con 10 filas
+2025-12-27 02:07:33,680 - INFO - Transformacion lista. Dimension: 10 filas, Hechos: 10 filas
+2025-12-27 02:07:33,704 - INFO - --Iniciando carga relacional--
+2025-12-27 02:07:33,720 - INFO - Insertando 10 nuevas criptomonedas en Dimension
+2025-12-27 02:07:33,743 - INFO - Cargando 10 registros de mercado
+2025-12-27 02:07:33,748 - INFO - Carga Relacionas completada con exito
