@@ -1,6 +1,3 @@
-Aquí tienes el código fuente completo del archivo `README.md`. Solo tienes que copiar el bloque de abajo y pegarlo en tu archivo en GitHub.
-
-```markdown
 # crypto-Analytics ETL Pipeline
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge&logo=python&logoColor=white)
@@ -11,7 +8,7 @@ Un pipeline de Ingeniería de Datos **contenerizado** y **automatizado** que ext
 
 ---
 
-## 🏗️ Arquitectura del Proyecto
+## Arquitectura del Proyecto
 
 El sistema sigue una arquitectura de microservicios orquestada por Docker Compose:
 
@@ -39,7 +36,7 @@ graph LR
 
 ---
 
-## 📊 Modelo de Datos (Star Schema)
+## Modelo de Datos (Star Schema)
 
 Los datos se almacenan normalizados para optimizar el análisis histórico:
 
@@ -50,7 +47,7 @@ Los datos se almacenan normalizados para optimizar el análisis histórico:
 
 ---
 
-## 🚀 Instalación y Uso
+## Instalación y Uso
 
 Puedes ejecutar este proyecto de dos maneras: usando **Docker (Recomendado)** o manualmente en tu entorno local.
 
@@ -132,7 +129,7 @@ python main.py
 
 ---
 
-## 📂 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```text
 crypto-etl-pipeline/
@@ -156,7 +153,7 @@ crypto-etl-pipeline/
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 * **Lenguaje:** Python 3.12
 * **Librerías:** Pandas, SQLAlchemy, Requests, Psycopg2-binary, Python-dotenv.
@@ -166,7 +163,3 @@ crypto-etl-pipeline/
 ---
 
 Hecho por Donosty
-
-```
-
-```
